@@ -1,0 +1,29 @@
+<html>
+<head>
+  <title>Voting Eligibility</title>
+</head>
+<body>
+  <h2>Check Voting Eligibility</h2>
+
+  <!-- Input fields -->
+  <p>
+    Enter Name: <input type="text" id="nameInput" placeholder="Enter name"><br><br>
+    Enter Age: <input type="number" id="ageInput" placeholder="Enter age"><br><br>
+    <button onclick="checkEligibility()">Check</button>
+  </p>
+
+  <!-- Result area -->
+  <div id="result"></div>
+
+  <script>
+    function checkEligibility() {
+      let name = document.getElementById("nameInput").value;
+      let age = document.getElementById("ageInput").value;
+      let resultDiv = document.getElementById("result");
+      let message = "";
+
+      if (name === "" || age === "") {
+        alert("⚠ Please enter both name and age.");
+        return;
+      }
+

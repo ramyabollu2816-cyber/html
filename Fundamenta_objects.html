@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Fundamental Objects in JavaScript</h2>
+<p id="demo"></p>
+
+<script>
+// 1. Object
+let student = {name: "Alice", age: 22};
+let objInfo = "Object Keys: " + Object.keys(student) + "<br>";
+
+// 2. Function
+function add(a, b) {
+  return a + b;
+}
+let funcInfo = "Function add(2,3) = " + add(2,3) + 
+               ", Number of Parameters: " + add.length + "<br>";
+
+// 3. Boolean
+let isAdult = new Boolean(student.age > 18);
+let boolInfo = "Boolean Value: " + isAdult.valueOf() + "<br>";
+
+// 4. Symbol
+let id = Symbol("studentId");
+student[id] = 101;
+let symInfo = "Symbol Property Value: " + student[id] + "<br>";
+
+// 5. BigInt
+let big = 123456789012345678901234567890n;  // BigInt
+let bigInfo = "BigInt Example: " + big + "<br>";
+
+// Display all
+document.getElementById("demo").innerHTML = 
+  objInfo + funcInfo + boolInfo + symInfo + bigInfo;
+</script>
+</body>
+</html>
